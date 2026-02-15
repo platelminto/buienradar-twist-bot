@@ -1,0 +1,14 @@
+name = "buienradar-twist-bot"
+main = "src/index.ts"
+compatibility_date = "2025-01-01"
+
+
+[triggers]
+# All 4 UTC times that map to 15:00 and 16:30 Amsterdam time across CET/CEST.
+# The scheduled() handler checks actual Amsterdam time and skips the "wrong" firings.
+crons = [
+  "0 13 * * 1,2,4",   # 15:00 CEST (summer)
+  "0 14 * * 1,2,4",   # 15:00 CET (winter)
+  "30 14 * * 1,2,4",  # 16:30 CEST (summer)
+  "30 15 * * 1,2,4",  # 16:30 CET (winter)
+]

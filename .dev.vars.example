@@ -1,0 +1,4 @@
+TWIST_WEBHOOK_URL=https://twist.com/api/v3/integration_incoming/post_data?install_id=XXX&install_token=XXX
+LATITUDE=52.37
+LONGITUDE=4.90
+COMMUTE_MINUTES=10
